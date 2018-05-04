@@ -20,7 +20,7 @@
 + References
 
 # **Introduction**
-Stellar Trek is an immersive VR game that tasks users to transform Mars from the inhabitable, barren and cold planet that it is to a habitable, Earth-like environment. To do so requires deep scientific thinking including in areas such as environmental science, chemistry and astronomy, as well as problem solving skills and out-of-the box thinking. The game-like format encourages engagement and creativity, both of which are lacking in alternative modes of learning such traditional textbook problems, lectures or even videos. As a whole, Stellar Trek is an innovative approach to understanding and tackling out-of-this world phenomenon and problems. 
+_Stellar Trek_ is an immersive VR game that tasks users to transform Mars from the inhabitable, barren and cold planet that it is to a habitable, Earth-like environment. To do so requires deep scientific thinking including in areas such as environmental science, chemistry and astronomy, as well as problem solving skills and out-of-the box thinking. The game-like format encourages engagement and creativity, both of which are lacking in alternative modes of learning such traditional textbook problems, lectures or even videos. As a whole, _Stellar Trek_ is an innovative approach to understanding and tackling out-of-this world phenomenon and problems. 
 
 # **Learning Goals**
 The user will need to have a basic knowledge of environmental science. This game will tap into this knowledge and enhance it even further by implementing these concepts onto Mars. Our game heavily relies on a constructivist way of learning as the user must cultivate the planet around them. To pique the interest of our target demographic of middle schoolers and above, we want to market this game to science/history classrooms and influencers. 
@@ -84,7 +84,7 @@ In the future, we would like to add more missions, landscape and multi-player fe
 
 The landscape right now is also not as complete as it could be – by using maps developed by NASA that contains real landscape features present on Mars, we can provide users with a more accurate account of the planet, making the game even more realistic and engaging. 
 
-Finally, adding a multi-player component to the game could be really useful in the classroom environment. With students working together in teams (perhaps in competition with each other), students can learn teamwork skills while also engaging with the scientific concepts listed previously. Just as a NASA mission consists of numerous scientists, researchers, astronauts and people, adding a multi-player component to Stellar Trek could simulate a similar environment.
+Finally, adding a multi-player component to the game could be really useful in the classroom environment. With students working together in teams (perhaps in competition with each other), students can learn teamwork skills while also engaging with the scientific concepts listed previously. Just as a NASA mission consists of numerous scientists, researchers, astronauts and people, adding a multi-player component to _Stellar Trek_ could simulate a similar environment.
 
 # **Conclusion**
 

@@ -47,7 +47,7 @@ In addition, The Mars Society, a nonprofit organization that advocates putting b
 
 However, most related work centers around helping NASA and other space agencies to coordinate missions and explore the planet for scientific research purposes. Our project, on the other hand, looks to use virtual reality to teach students scientific concepts using Mars, a very different goal from that of NASA or the Mars Society. While they need their visualizations and experiences to be extremely accurate and catered to research scientists, our experience need not be so precise but has to be much more accessible to students. 
 
-# **Testing: Test 1**
+# **Testing: Test 1 (Exploration) **
 
 ## 1. Functionality
 In this paper prototype, users explore a room that simulates Mars to learn environmental science, chemistry and astronomy concepts. To do so, we scattered papers around the room with labels and explanations, and users walk around the room, learning about different features of Mars including the chemical composition of the atmosphere, why Mars is red and the names of craters. The goal was that because of the new and unique environment that is Mars, users would want to explore the area and learn on their own.
@@ -55,7 +55,7 @@ In this paper prototype, users explore a room that simulates Mars to learn envir
 ## 2. User Feedback
 While the reception for the prototype was positive, there were many areas for improvement. As a whole, users did not generally understand their tasks or goals, and felt that they just walked around the room but did not learn any concrete concepts. The order in which you visited certain features also mattered, as some were much more complex than others. However, almost all test users commented on how they liked the idea of exploring Mars in VR.
 
-# **Testing: Test 2**
+# **Testing: Test 2 (Game) **
 
 ## 1. Functionality
 In this second prototype, we improved upon our first in order to address the users’ feedback. More specifically, instead of just exploring a room (that simulates Mars) and getting feedback on what each object the user was interacting with was, we wanted to make the experience more interactive and engaging. To do so, we created a game in which users have to conduct missions to terraform Mars. These missions require scientific knowledge and a deep understanding of the science of Mars, but also add an element of creativity. 

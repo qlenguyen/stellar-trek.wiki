@@ -44,8 +44,15 @@ The above missions illustrate the progression of steps that the user has to take
 
 # **Testing: Test 1**
 
+## 1. Functionality
+
+## 2. User Feedback
 
 # **Testing: Test 2**
+
+## 1. Functionality
+
+## 2. User Feedback
 
 # **Prototype**
 

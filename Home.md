@@ -87,6 +87,7 @@ The landscape right now is also not as complete as it could be – by using maps
 Finally, adding a multi-player component to the game could be really useful in the classroom environment. With students working together in teams (perhaps in competition with each other), students can learn teamwork skills while also engaging with the scientific concepts listed previously. Just as a NASA mission consists of numerous scientists, researchers, astronauts and people, adding a multi-player component to _Stellar Trek_ could simulate a similar environment.
 
 # **Conclusion**
+Stellar Trek is an interactive VR game that tasks students to terraform Mars into a habitable planet. Because of the complexity of the task, from making the atmosphere thicker to introducing oxygen to obtaining liquid water, students require deep scientific thinking in areas such as environmental science, chemistry and astronomy, as well as problem solving skills and out-of-the box thinking. Ultimately, Stellar Trek provides an innovative approach to learning the science of Mars that complements alternative modes of learning currently used. 
 
 # **References** 
 The Millennial Project: Colonizing the Galaxy in Eight Easy Steps by Marshall Thomas Savage

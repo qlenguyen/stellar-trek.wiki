@@ -89,5 +89,10 @@ Finally, adding a multi-player component to the game could be really useful in t
 # **Conclusion**
 
 # **References** 
-An enormous thank you to:
-https://mars.nasa.gov/maps/explore-mars-map/fullscreen/
+The Millennial Project: Colonizing the Galaxy in Eight Easy Steps by Marshall Thomas Savage
+C. McKay, J. Kasting and O.Toon, "Making Mars Habitable," Nature 352:489-496, 1991. M.J. Fogg, "A Synergic Approach to Terraforming Mars," JBIS, 45, 315-329, 1992.
+5. P. Birch, "Terraforming Mars Quickly," JBIS, 45, 331-340, 1992.
+https://www.space.com/20560-mars-atmosphere-lost-curiosity-rover.html 
+http://web.mit.edu/aeroastro/www/people/dnewman/bio.html
+https://www.space.com/40460-virtual-reality-mars-base-kickstarter.html
+http://www.users.globalnet.co.uk/~mfogg/zubrin.htm

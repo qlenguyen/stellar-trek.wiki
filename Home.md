@@ -14,7 +14,7 @@
 + References
 
 # **Introduction**
-Stellar Trek is an immersive virtual reality game that lets users transform Mars into a habitable planet. An experience that taps into one's knowledge of planet Earth and the many facets that affect our survival. This game encourages innovation and creativity. 
+Stellar Trek is an immersive virtual reality game that lets the user transform Mars into a habitable planet. An experience that taps into one's knowledge of planet Earth and the many facets that affect our survival. This game encourages innovation and creativity. 
 
 # **Learning Goals**
 The user will need to have a basic knowledge of environmental science. This game will tap into this knowledge and enhance it even further by implementing these concepts onto Mars. For example: the user will have to find a water source to survive. 
@@ -27,12 +27,12 @@ The user will need to have a basic knowledge of environmental science. This game
 # **Prototype**
 
 ## 1. Functionality
-For this game the user will use the two controllers in a 6-D environment. The left hand controller will have the starter pack: which will include: test tubes (for testing water and soil), seeds, mirror, pocket knife, rope and a computer. 
-The right hand controller will pick up objects and also act as a laser that can show the user the functionality of the many objects on Mars. This game will be played from a third person perspective. 
+For this game the user will use the two controllers. The left hand controller will have the starter pack: which will include: test tubes, (that will test the water and soil) seeds, mirror, pocket knife, rope and a computer. 
+The right hand controller will pick up objects and also act as a laser that can show the user the functionality of the many objects on Mars. 
 
 ## 2. Design Process
-This design process was mostly building an aesthetically pleasing planet.
- 
+Designing this game was a very fulfilling process, as we used real live maps scanned by NASA to create as close to a realistic environment as possible. In many ways we did the art work on Unity ourselves, so we were all limited 
+
 ## 3. Development Process
 
 # **Future Work**

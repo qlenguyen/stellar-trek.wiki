@@ -28,7 +28,7 @@ The user will need to have a basic knowledge of environmental science. This game
 
 ## 1. Functionality
 For this game the user will use the two controllers. The left hand controller will have the starter pack: which will include: test tubes, (that will test the water and soil) seeds, mirror, pocket knife, rope and a computer. 
-The right hand controller will pick up objects and also act as a laser that can show the user the functionality of the many objects on Mars. 
+The right hand controller will pick up objects and also act as a laser that can show the user the functionality of the many objects on Mars. This game will be played from a third person perspective. 
 
 ## 2. Design Process
 

@@ -80,7 +80,11 @@ To improve up on this, our second version that we testing was much more interact
 After these two rounds of testing, we moved to produce a prototype in Unity, which includes one mission: collecting samples from Mars to find a water source. By using a Mars-like terrain, a futuristic rover and a created polar cap terrain, we allowed users to walk around Mars near the North polar cap. We then added the functionality to grab a sample from the polar cap to allow the user to understand the chemical composition of the polar cap, which is central to terraforming Mars.
 
 # **Future Work**
-We hope this will bring a favorable response from our users and we will work to package this for potentially interested developers. 
+In the future, we would like to add more missions, landscape and multi-player features. Currently, we have one mission, taking a sample from the North polar ice cap, but as we outlined, there are many potential missions that a user can undertake in order to terraform Mars, from diverting asteroids to planting super plants. Adding these to our project would allow for a more complete product and one that would test the user on a more diverse set of scientific concepts. 
+
+The landscape right now is also not as complete as it could be – by using maps developed by NASA that contains real landscape features present on Mars, we can provide users with a more accurate account of the planet, making the game even more realistic and engaging. 
+
+Finally, adding a multi-player component to the game could be really useful in the classroom environment. With students working together in teams (perhaps in competition with each other), students can learn teamwork skills while also engaging with the scientific concepts listed previously. Just as a NASA mission consists of numerous scientists, researchers, astronauts and people, adding a multi-player component to Stellar Trek could simulate a similar environment.
 
 # **Conclusion**
 

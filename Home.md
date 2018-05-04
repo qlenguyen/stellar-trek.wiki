@@ -93,7 +93,7 @@ The Millennial Project: Colonizing the Galaxy in Eight Easy Steps by Marshall Th
 
 C. McKay, J. Kasting and O.Toon, "Making Mars Habitable," Nature 352:489-496, 1991. M.J. Fogg, "A Synergic Approach to Terraforming Mars," JBIS, 45, 315-329, 1992.
 
-5. P. Birch, "Terraforming Mars Quickly," JBIS, 45, 331-340, 1992.
+P. Birch, "Terraforming Mars Quickly," JBIS, 45, 331-340, 1992.
 
 https://www.space.com/20560-mars-atmosphere-lost-curiosity-rover.html 
 

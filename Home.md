@@ -14,13 +14,24 @@
 + References
 
 # **Introduction**
-Stellar Trek is an immersive virtual reality game that lets the user transform Mars into a habitable planet. An experience that taps into one's knowledge of planet Earth and the many facets that affect our survival. This game encourages innovation and creativity. 
+Stellar Trek is an immersive VR game that tasks users to transform Mars from the inhabitable, barren and cold planet that it is to a habitable, Earth-like environment. To do so requires deep scientific thinking including in areas such as environmental science, chemistry and astronomy, as well as problem solving skills and out-of-the box thinking. The game-like format encourages engagement and creativity, both of which are lacking in alternative modes of learning such traditional textbook problems, lectures or even videos. As a whole, Stellar Trek is an innovative approach to understanding and tackling out-of-this world phenomenon and problems. 
 
 # **Learning Goals**
 The user will need to have a basic knowledge of environmental science. This game will tap into this knowledge and enhance it even further by implementing these concepts onto Mars. For example: the user will have to find a water source to survive. 
  
 # **Project Concept**
-- The user begins on Mars with a rover giving an introduction of the planet. The year is 2080 and enough gravity has been imported onto Mars to create an atmosphere, although it still mostly consistent of CO2. The user is secluded to a small part of the planet, surrounded by the craters around Acidalia Plantitia and the ice poles of Gemina Lingula. 
+The year is 2080 and the Earth is in peril due to a nuclear war. The closest planet is Mars, and the user is tasked with making Mars habitable. There are a few hurdles in the way, though: Mars’s atmosphere is much too thin, the planet is too cold, there is no liquid water and it really is uninhabitable. Therefore, the user must go through a series of missions to try to terraform Mars into a livable planet. 
+Of course, because it is 2080, major scientific advancements have been made that can enable this ambitious goal to be met, including much faster rocket deployments from Earth and genetically modified plants that can photosynthesize at a much faster rate.
+
+The user begins on Mars by a rover, which acts as a guide to the user during the course of their field work on Mars. Initially, the user is secluded to a small part of the planet, surrounded by the craters around Acidalia Plantitia and the ice poles of Gemina Lingula. After a brief introduction by the rover to the planet, controllers and game, the user sets off on his or her first mission!
+
+The missions, in order, are as follows:
+1.	Collect samples from the ice pole: the ice pole is central to terraforming Mars. There are two permanent polar ice caps on Mars, and the user is placed near one during the onset of the game. During a pole’s winter, the pole lies in darkness, chilling the surface and causing the deposition of 25-30% of the atmosphere into dry ice, or CO2. However, when exposed to sunlight, the frozen carbon dioxide sublimes. In addition to slabs of carbon dioxide, these poles consist of primarily of water ice (around 1.6 million cubic km of ice). Understanding the composition of the polar caps is central to unlocking liquid water and a thicker atmosphere.
+2.	Melting the polar ice caps: from Mission 1, the user learns that the polar ice caps have water ice! Unfortunately, it is not in liquid form, and therefore not very useful to humans, plants or animals. The user, per the advice given by the rover, is tasked with calling NASA to deploy mirrors from Earth that can reflect solar radiation in order to help melt portions of the polar ice cap to release CO2 and water!
+3.	Planting super plants: one of the major scientific developments made on Earth by 2080 was the development of genetically modified plants that photosynthesize at a much faster rate. These were initially developed to combat global warming and the rise of greenhouse gas concentrations on Earth but have also been given to the user on Mars. Using soil, which was also brought from Earth, and the liquid water generated from Mission 2, the user now is tasked with planting these super plants, which use the atmospheric carbon dioxide to generate oxygen, another key ingredient of life.
+4.	Generating background gases: while the oxygen is central to life, the atmosphere is still too thin to support it. This mission entails calling NASA once again to help divert asteroids which are high in ammonia (NH3) to Mars. By doing so releases the gas and helps generate a nitrogen source, which can serve to thicken the atmosphere as it does on Earth, while still not being too reactive. 
+
+The above missions illustrate the progression of steps that the user has to take to help terraform Mars. While many more missions can be added to those above, even the four outlined highlight the interdisciplinary nature of this game when it comes to understanding environmental science to chemistry to astronomy, as well as the problem solving nature of the game.
 
 # **Related Work**
 

@@ -76,9 +76,8 @@ As described above, we used a two-stage testing procedure in order to understand
 
 To improve up on this, our second version that we testing was much more interactive by using a game format. Here, users had missions that they had to accomplish, including melting the polar caps and planting super plants (refer to Project Concept section for more details), and had to use their scientific knowledge and problem-solving skills to tackle each one. Users found this to be much more fun and efficacious in learning about the science behind Mars. 
 
-After these two rounds of testing, we moved to produce a prototype in Unity, which includes one mission: collecting samples from Mars to find a water source. By using a Mars-like terrain, a futuristic rover and a created polar cap terrain, we allowed users to walk around Mars near the North polar cap. We then added the functionality to grab a sample from the polar cap to allow the user to understand the chemical composition of the polar cap, which is central to terraforming Mars.
-
 ## 3. Development Process
+After these two rounds of testing, we moved to produce a prototype in Unity, which includes one mission: collecting samples from Mars to find a water source. By using a Mars-like terrain, a futuristic rover and a created polar cap terrain, we allowed users to walk around Mars near the North polar cap. We then added the functionality to grab a sample from the polar cap to allow the user to understand the chemical composition of the polar cap, which is central to terraforming Mars.
 
 # **Future Work**
 We hope this will bring a favorable response from our users and we will work to package this for potentially interested developers. 

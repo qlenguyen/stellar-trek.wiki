@@ -31,6 +31,7 @@ For this game the user will use the two controllers. The left hand controller wi
 The right hand controller will pick up objects and also act as a laser that can show the user the functionality of the many objects on Mars. This game will be played from a third person perspective. 
 
 ## 2. Design Process
+This design process was mostly consistent of our building the planet on unity. 
 
 ## 3. Development Process
 

@@ -51,8 +51,10 @@ The above missions illustrate the progression of steps that the user has to take
 # **Testing: Test 2**
 
 ## 1. Functionality
+In this second prototype, we improved upon our first in order to address the users’ feedback. More specifically, instead of just exploring a room (that simulates Mars) and getting feedback on what each object the user was interacting with was, we wanted to make the experience more interactive and engaging. To do so, we created a game in which users have to conduct missions to terraform Mars. These missions require scientific knowledge and a deep understanding of the science of Mars, but also add an element of creativity. 
 
 ## 2. User Feedback
+The user feedback for this second test was much more positive. One user said that “the game format was really motivating” and that it allowed him to enjoy the process of learning about Mars. Another said that she appreciated how the “science and the fun were intertwined.” This was also an important quality of our product, as we want the user to be able to learn without it feeling like a chore, while still having the science central to the game itself. 
 
 # **Prototype**
 

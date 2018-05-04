@@ -66,9 +66,9 @@ The user feedback for this second test was much more positive. One user said tha
 # **Prototype**
 
 ## 1. Functionality
-For this game the user will use the two controllers.
-The left hand controller will have the starter pack: which will include: test tubes, (that will test the water and soil) seeds, mirror, pocket knife, rope and a computer. 
-The right hand controller will pick up objects and also act as a laser that can show the user the functionality of the many objects on Mars. 
+The user will have two controllers to navigate and explore Mars. The left-hand controller controls movement using the joystick while the right-hand controller picks up objects and also acts as a laser that can show the user the functionality of many of the objects on Mars. 
+
+In this prototype, the user is introduced to the game, planet and controllers, and then tasked to find samples that contain water. A test tube is given to the user, which he or she can grab using their right controller. Using this test tube, they can explore Mars using the left controller and sample different compounds. Because Mars only contains water (in the form of ice) at its poles, the user will have to find his or her way to the poles, grab a sample and then head back to the rover for confirmation that the sample is indeed water. When grabbing water in the form of ice, the test tube will chance color, indicating that the sample was collected correctly.
 
 ## 2. Design Process
 Designing this game was a very fulfilling process, as we used real live maps scanned by NASA to inspire as close to a realistic environment as possible. However our content was limited to the stock assets on unity. 

@@ -104,3 +104,5 @@ https://www.space.com/40460-virtual-reality-mars-base-kickstarter.html
 http://www.users.globalnet.co.uk/~mfogg/zubrin.htm
 
 http://igem.org/wiki/images/6/60/Valencia_Ethics_Review.pdf
+
+https://www.hou.usra.edu/meetings/V2050/pdf/8250.pdf

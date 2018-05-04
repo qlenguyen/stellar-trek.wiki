@@ -45,8 +45,10 @@ The above missions illustrate the progression of steps that the user has to take
 # **Testing: Test 1**
 
 ## 1. Functionality
+In this paper prototype, users explore a room that simulates Mars to learn environmental science, chemistry and astronomy concepts. To do so, we scattered papers around the room with labels and explanations, and users walk around the room, learning about different features of Mars including the chemical composition of the atmosphere, why Mars is red and the names of craters. The goal was that because of the new and unique environment that is Mars, users would want to explore the area and learn on their own.
 
 ## 2. User Feedback
+While the reception for the prototype was positive, there were many areas for improvement. As a whole, users did not generally understand their tasks or goals, and felt that they just walked around the room but did not learn any concrete concepts. The order in which you visited certain features also mattered, as some were much more complex than others. However, almost all test users commented on how they liked the idea of exploring Mars in VR.
 
 # **Testing: Test 2**
 

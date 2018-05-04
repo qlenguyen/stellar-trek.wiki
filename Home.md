@@ -41,6 +41,11 @@ The missions, in order, are as follows:
 The above missions illustrate the progression of steps that the user has to take to help terraform Mars. While many more missions can be added to those above, even the four outlined highlight the interdisciplinary nature of this game when it comes to understanding environmental science to chemistry to astronomy, as well as the problem solving nature of the game.
 
 # **Related Work**
+There have been many conceptions of using virtual reality to explore space and planets in our solar system. Notably, former NASA Deputy Administrator and MIT professor Dava Newman has developed a virtual reality tour of Mars using augmented reality headsets, which is employed in NASA to coordinate missions. She demonstrated this concept at WSJDLive conference in Laguna Beach, California, as well as the class she presented at for Designing Virtual Reality Applications for Learning and Creativity in 2018. 
+
+In addition, The Mars Society, a nonprofit organization that advocates putting boots on the Red Planet, has launched a Kickstarter campaign to fund a tool called MarsVR. Once operational, MarsVR will aid crewmembers performing simulated Red Planet missions at the Mars Society’s Mars Desert Research Society (MDRS) in rural Utah.
+
+However, most related work centers around helping NASA and other space agencies to coordinate missions and explore the planet for scientific research purposes. Our project, on the other hand, looks to use virtual reality to teach students scientific concepts using Mars, a very different goal from that of NASA or the Mars Society. While they need their visualizations and experiences to be extremely accurate and catered to research scientists, our experience need not be so precise but has to be much more accessible to students. 
 
 # **Testing: Test 1**
 

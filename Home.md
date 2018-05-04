@@ -22,8 +22,6 @@
 # **Introduction**
 _Stellar Trek_ is an immersive VR game that tasks users to transform Mars from the inhabitable, barren and cold planet that it is to a habitable, Earth-like environment. To do so requires deep scientific thinking including in areas such as environmental science, chemistry and astronomy, as well as problem solving skills and out-of-the box thinking. The game-like format encourages engagement and creativity, both of which are lacking in alternative modes of learning such traditional textbook problems, lectures or even videos. As a whole, _Stellar Trek_ is an innovative approach to understanding and tackling out-of-this world phenomenon and problems. 
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/HEAsxGeI71g" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-
 # **Learning Goals**
 As a whole, our project looks to help teach core environmental science, chemistry and astronomy concepts as well as problem solving and critical thinking. Our target audience is Middle School and beginning High School students, which will be at a point of maturity to be able to follow through on the missions they are assigned. Learning theories were central to the formation of this project and addressing these goals. 
 

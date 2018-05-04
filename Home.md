@@ -1,7 +1,7 @@
 ![](http://nikhilmurthy.net/wp-content/uploads/2018/05/Mars-Presentation-2.png)
 
 # **Index**
-+ Introduction (#Introduction)
++ Introduction
 + Learning Goals
 + Project Concept
 + Related Work

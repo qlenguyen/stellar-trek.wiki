@@ -66,7 +66,8 @@ The user feedback for this second test was much more positive. One user said tha
 # **Prototype**
 
 ## 1. Functionality
-The user will have two controllers to navigate and explore Mars. The left-hand controller controls movement using the joystick while the right-hand controller picks up objects and also acts as a laser that can show the user the functionality of many of the objects on Mars. 
+The user will have two controllers to navigate and explore Mars. 
+The left-hand controller controls movement using the joystick while the right-hand controller picks up objects and also acts as a laser that can show the user the functionality of many of the objects on Mars. 
 
 In this prototype, the user is introduced to the game, planet and controllers, and then tasked to find samples that contain water. A test tube is given to the user, which he or she can grab using their right controller. Using this test tube, they can explore Mars using the left controller and sample different compounds. Because Mars only contains water (in the form of ice) at its poles, the user will have to find his or her way to the poles, grab a sample and then head back to the rover for confirmation that the sample is indeed water. When grabbing water in the form of ice, the test tube will chance color, indicating that the sample was collected correctly.
 

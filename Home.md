@@ -66,16 +66,21 @@ The user feedback for this second test was much more positive. One user said tha
 # **Prototype**
 
 ## 1. Functionality
-For this game the user will use the two controllers. The left hand controller will have the starter pack: which will include: test tubes, (that will test the water and soil) seeds, mirror, pocket knife, rope and a computer. 
+For this game the user will use the two controllers.
+The left hand controller will have the starter pack: which will include: test tubes, (that will test the water and soil) seeds, mirror, pocket knife, rope and a computer. 
 The right hand controller will pick up objects and also act as a laser that can show the user the functionality of the many objects on Mars. 
 
 ## 2. Design Process
-Designing this game was a very fulfilling process, as we used real live maps scanned by NASA to create as close to a realistic environment as possible. In many ways we did the art work on Unity ourselves, so we were all limited 
+Designing this game was a very fulfilling process, as we used real live maps scanned by NASA to inspire as close to a realistic environment as possible. However our content was limited to the stock assets on unity. 
+
 
 ## 3. Development Process
 
 # **Future Work**
+We hope this will bring a favorable response from our users and we will work to package this for potentially interested developers. 
 
 # **Conclusion**
 
 # **References** 
+An enormous thank you to:
+https://mars.nasa.gov/maps/explore-mars-map/fullscreen/
